@@ -108,3 +108,23 @@ Classes — three character classes (Knight / Wizard / Assassin) you swap betwee
 ### 🗂️ Project Zip
 [`BoneAndBlade.zip`](BoneAndBlade.zip) — contains `Assets/`, `Packages/`, `ProjectSettings/`
 
+### Submission — Rogue Assassin
+### 👤 Name
+Tamanna Mohan
+
+### 🧠 Theme
+Dependency — ROGUE ASSASSIN is a top-down 2D stealth game where you play as a lone assassin sneaking through enemy territory. Avoid enemy vision cones, knife targets from behind, and chain your kills — each knife kill earns a bullet, each bullet kill earns a shotgun shell. Get spotted and you're dead. Survive 3 levels, face BOSS_OMEGA in the final showdown, and prove you're the ultimate rogue.                           
+
+### 🔗 Itch.io Link
+[Play Rogue Assassin](https://tamix1809.itch.io/rogue-assassin-game)
+
+### 📦 Source Repo
+[github.com/tamanna1809/RougeAssassinGame](https://github.com/tamanna1809/RougeAssassinGame)
+
+### 🗂️ Project Zip
+[`RogueAssassin.zip`](https://drive.google.com/file/d/103kddksW7gEIanfAzdY-beXmJJtKGaf9/view?usp=sharing) — contains `Assets/`, `Packages/`, `ProjectSettings/`
+
+### 🎥 Demo Video
+[Watch Demo](https://drive.google.com/file/d/1YjwhYkjNsu116PQanUvoWsFqiZcSiGjX/view?usp=sharing)
+
+
